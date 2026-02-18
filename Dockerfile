@@ -9,6 +9,6 @@ RUN pip install flask
 COPY . .
 
 # Expondo a porta que combinamos
-EXPOSE 500
+EXPOSE 5000
 
 CMD ["python", "app.py"]
